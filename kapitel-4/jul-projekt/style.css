@@ -1,3 +1,4 @@
+@import url('https://fonts.googleapis.com/css2?family=Cherry+Cream+Soda&display=swap');
 /* Enkel CSS-reset */
 html {
     box-sizing: border-box;
@@ -12,4 +13,56 @@ body, h1, h2, h3, h4, h5, h6, p, ul {
 img {
     max-width: 100%;
     height: auto;
+}
+body{
+    background-image: url(./bilder/christmaslock.png);
+    background-size: 700px 400px;
+
+header{
+    h1{
+        text-shadow: 5px, 5px, yellow;
+        background-color: green;
+        color: red;
+        width: fit-content;
+        padding: 40px;
+        font-family: "Cherry Cream Soda";
+        font-size: 100px;
+        margin-left: auto;
+        margin-right: auto;
+        margin-top: 100px;
+        border-style: dotted;
+        border-color: yellow;
+        outline-style: ridge;
+        outline-color: red;
+        box-shadow: 10px 10px 10px 5px whitesmoke;
+    }
+    nav{
+        flex-direction: column;
+        background-color: green;
+        width: fit-content;
+        margin-left: auto;
+        margin-right: auto;
+        padding: 40px;
+        border-radius: 40px;
+        border-style: dotted;
+        border-color: yellow;
+        outline-style: ridge;
+        outline-color: red;
+        box-shadow: 10px 10px 10px 5px whitesmoke;
+    }
+    a{
+        background-color: red;
+        font-size: 50px;
+        text-decoration: none;
+        font-family: "Cherry Cream Soda";
+        color: yellow;
+        margin-left: 20px;
+        border-radius: 20px;
+        padding: 10px;
+        border-style: dotted;
+        border-color: yellow;
+        outline-style: ridge;
+        outline-color: red;
+    }
+}
 }
